@@ -18,3 +18,10 @@ function createTask(description: string) {
 
   return newTask;
 }
+
+function updateTask(id: number, tasks: Task[], newDescription: string) {
+  const targetTask = tasks.find((task) => (task.id = id));
+  if (targetTask) {
+    targetTask.description = newDescription;
+  }
+}
